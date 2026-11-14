@@ -1,1 +1,3 @@
-# ArnavBansal09.github.io
+# arnav-bansal.me
+
+Portfolio of Arnav Bansal.

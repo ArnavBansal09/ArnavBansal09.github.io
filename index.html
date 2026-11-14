@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arnav Bansal · A memo on hiring me</title>
+<meta name="description" content="Arnav Bansal, founder of Violette and IIM Bangalore Class of 2028. A memo for venture funds in the Gulf and Singapore on eight weeks of sourcing and screening, 4 January to 26 February 2027.">
+<style>
+/* Colour system, one reason per colour.
+   paper    #F7F7F5  neutral near-white, no blue cast; calm for long reading on screens
+   card     #FFFFFF  the sheet the content sits on, same white as the printed memo
+   ink      #141716  near-black: authority and legibility
+   graphite #575C59  supporting text, so the main point always reads first
+   accent   #1D5A3F  evergreen: growth, money and "go". Used only where we ask for action or recommend
+   track    #8A6A12  ochre: wait and watch.   pass #8E3226 brick: stop.
+   Verdicts follow a traffic light anyone reads without a legend.
+   Light only, by choice: a partner in dark mode sees the same document we sent. Helvetica throughout. */
+:root {
+  --paper: #f7f7f5;
+  --card: #ffffff;
+  --ink: #141716;
+  --graphite: #575c59;
+  --line: #e4e5e2;
+  --line-strong: #c8cbc6;
+  --accent: #1d5a3f;
+  --on-accent: #ffffff;
+  --track: #8a6a12;
+  --pass: #8e3226;
+  --sans: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body { background: var(--paper); color: var(--ink); font: 16px/1.6 var(--sans); -webkit-font-smoothing: antialiased; font-variant-numeric: tabular-nums; }
+a { color: var(--ink); text-decoration-color: var(--line-strong); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+a:hover { color: var(--accent); text-decoration-color: var(--accent); }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
+h1, h2, h3 { font-family: var(--sans); font-weight: 700; line-height: 1.15; margin: 0; text-wrap: balance; letter-spacing: -.01em; }
+p { margin: 0; }
+.wrap { max-width: 1060px; margin: 0 auto; padding: 0 24px; }
+.muted { color: var(--graphite); }
+.small { font-size: 14px; }
+
+/* Top bar */
+header.top { position: sticky; top: 0; z-index: 10; background: var(--paper); border-bottom: 1px solid var(--line); }
+header.top .wrap { display: flex; align-items: center; gap: 18px; padding-top: 12px; padding-bottom: 12px; }
+.name { font-size: 18px; font-weight: 700; color: var(--ink); text-decoration: none; white-space: nowrap; letter-spacing: -.01em; }
+.status { font-size: 13px; color: var(--graphite); white-space: nowrap; padding-left: 14px; border-left: 1px solid var(--line); }
+.status i { display: none; }
+header.top nav { display: flex; gap: 16px; margin-left: auto; font-size: 14px; }
+header.top nav a { white-space: nowrap; color: var(--graphite); text-decoration: none; padding: 4px 0; border-bottom: 2px solid transparent; }
+header.top nav a:hover { color: var(--ink); }
+header.top nav a[aria-current="true"] { color: var(--ink); border-bottom-color: var(--accent); }
+.btn { display: inline-flex; align-items: center; justify-content: center; padding: 9px 16px; border-radius: 3px; font-weight: 700; font-size: 14px; text-decoration: none; border: 1px solid var(--line-strong); color: var(--ink); background: var(--paper); white-space: nowrap; }
+.btn:hover { border-color: var(--ink); color: var(--ink); }
+.btn.primary { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+.btn.primary:hover { background: var(--ink); border-color: var(--ink); color: var(--paper); }
+.btn.small { padding: 6px 12px; font-size: 13px; }
+
+/* Cover */
+.cover { display: grid; grid-template-columns: minmax(0, 1fr) 290px; gap: 48px; padding: 44px 0 40px; border-bottom: 1px solid var(--line); align-items: start; scroll-margin-top: 80px; }
+.masthead { display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: 6px 14px; font-size: 13px; padding-bottom: 18px; border-bottom: 1px solid var(--line); margin-bottom: 28px; }
+.masthead .k { color: var(--graphite); text-transform: uppercase; letter-spacing: .08em; font-weight: 700; font-size: 11px; padding-top: 2px; }
+.masthead .v { color: var(--ink); }
+.cover h1 { font-size: clamp(34px, 5vw, 56px); line-height: 1.06; letter-spacing: -.025em; }
+.cover h1 .u { display: block; color: var(--graphite); font-weight: 400; }
+.eyebrow { font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--graphite); font-weight: 700; }
+.short { margin-top: 30px; }
+.three { margin: 12px 0 0; padding: 0; list-style: none; display: grid; gap: 12px; counter-reset: t; }
+.three li { counter-increment: t; display: grid; grid-template-columns: 28px minmax(0, 1fr); gap: 4px; font-size: 17px; max-width: 64ch; }
+.three li::before { content: counter(t) "."; color: var(--ink); font-weight: 700; font-size: 15px; padding-top: 2px; }
+.three b { font-weight: 700; }
+.cite { display: inline-grid; place-items: center; min-width: 18px; height: 18px; padding: 0 4px; margin-left: 3px; border-radius: 2px; background: transparent; border: 1px solid var(--line-strong); color: var(--graphite); font-size: 11px; font-weight: 700; text-decoration: none; vertical-align: 2px; }
+.cite:hover { border-color: var(--accent); color: var(--accent); }
+.verdict { background: var(--card); border: 1px solid var(--line); border-top: 3px solid var(--accent); border-radius: 2px; padding: 22px; display: grid; gap: 14px; position: sticky; top: 84px; }
+.stamp { justify-self: start; font-weight: 700; font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); border: 1.5px solid var(--accent); border-radius: 2px; padding: 4px 10px; }
+.verdict p { font-size: 14px; color: var(--graphite); }
+.verdict .dates { font-size: 21px; font-weight: 700; color: var(--ink); letter-spacing: -.01em; }
+.verdict .btns { display: flex; gap: 8px; flex-wrap: wrap; }
+
+
+/* This week's picks */
+.picks { padding: 40px 0 44px; border-bottom: 1px solid var(--line); display: grid; gap: 18px; scroll-margin-top: 70px; }
+.picks-head { display: flex; justify-content: space-between; gap: 12px 24px; align-items: flex-end; flex-wrap: wrap; }
+.picks-head h2 { font-size: 28px; letter-spacing: -.015em; max-width: 26ch; }
+.picks-head p { color: var(--graphite); font-size: 14px; max-width: 44ch; }
+.pick-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+.pick { background: var(--card); border: 1px solid var(--line); border-radius: 2px; padding: 18px; display: grid; gap: 12px; align-content: start; min-width: 0; }
+.pick-top { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
+.pick h3 { font-size: 20px; }
+.pick .where { font-size: 13px; color: var(--graphite); margin-top: 2px; }
+.pick .round { font-size: 13px; font-weight: 700; border-top: 1px solid var(--line); padding-top: 10px; }
+.pick dl { margin: 0; display: grid; gap: 10px; }
+.pick dt { font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--graphite); font-weight: 700; }
+.pick dd { margin: 3px 0 0; font-size: 14px; line-height: 1.5; }
+.pick .src { font-size: 12px; color: var(--graphite); }
+.pick .what { font-size: 14px; line-height: 1.5; }
+.figs { display: grid; gap: 8px; border-top: 1px solid var(--line); padding-top: 12px; }
+.fig { display: grid; grid-template-columns: 62px minmax(0, 1fr); gap: 10px; align-items: baseline; }
+.fig b { font-size: 18px; font-weight: 700; letter-spacing: -.01em; color: var(--ink); white-space: nowrap; }
+.fig span { font-size: 13px; line-height: 1.4; color: var(--graphite); }
+.call { border: 1px solid var(--line-strong); border-radius: 2px; padding: 12px; display: grid; gap: 6px; }
+.call-k { font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--graphite); font-weight: 700; }
+.call .p { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 10px; align-items: baseline; }
+.call .p b { font-size: 28px; font-weight: 700; letter-spacing: -.02em; line-height: 1; color: var(--ink); }
+.call .p span { font-size: 14px; font-weight: 700; line-height: 1.35; }
+.call .why { font-size: 13px; line-height: 1.45; color: var(--graphite); }
+.call .kill { font-size: 12px; line-height: 1.4; color: var(--graphite); border-top: 1px dashed var(--line-strong); padding-top: 6px; }
+.picks-foot { display: flex; gap: 12px 18px; align-items: center; flex-wrap: wrap; font-size: 15px; }
+.picks-foot b { font-weight: 700; }
+@media (max-width: 960px) { .pick-grid { grid-template-columns: minmax(0, 1fr); } }
+
+/* Numbers */
+.band { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-bottom: 1px solid var(--line); }
+.band div { padding: 22px 18px 22px 0; display: grid; gap: 4px; align-content: start; }
+.band div + div { padding-left: 18px; border-left: 1px solid var(--line); }
+.band b { font-size: 36px; font-weight: 700; line-height: 1; letter-spacing: -.02em; }
+.band span { font-size: 14px; color: var(--graphite); }
+
+/* Sections */
+section.block { display: grid; grid-template-columns: 190px minmax(0, 1fr); gap: 32px; padding: 52px 0; border-bottom: 1px solid var(--line); scroll-margin-top: 70px; }
+.label { display: grid; gap: 8px; align-content: start; }
+.label .num { font-size: 13px; color: var(--graphite); font-weight: 700; }
+.label .ttl { font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--graphite); font-weight: 700; }
+.label .note { font-size: 14px; line-height: 1.45; color: var(--graphite); border-left: 2px solid var(--line-strong); padding-left: 10px; margin-top: 6px; }
+.block h2 { font-size: 28px; margin-bottom: 8px; letter-spacing: -.015em; }
+.block .intro { color: var(--graphite); max-width: 62ch; margin-bottom: 26px; }
+
+/* What you get */
+.gets { display: grid; border-top: 1px solid var(--line); }
+.get { display: grid; grid-template-columns: 34px minmax(0, 1fr) 190px; gap: 6px 18px; padding: 18px 0; border-bottom: 1px solid var(--line); align-items: baseline; }
+.get .n { font-size: 13px; color: var(--graphite); font-weight: 700; }
+.get h3 { font-size: 19px; }
+.get p { color: var(--graphite); max-width: 60ch; margin-top: 4px; }
+.get .see { font-size: 14px; }
+.get .see a { font-weight: 700; }
+.get .see .none { color: var(--graphite); }
+
+/* Rules */
+.rules { display: grid; gap: 0; counter-reset: r; border-bottom: 1px solid var(--line); }
+.rule { display: grid; grid-template-columns: 48px minmax(0, 1fr); grid-template-rows: auto auto; gap: 12px 8px; padding: 26px 0 24px; border-top: 1px solid var(--line); counter-increment: r; }
+.rule::before { content: counter(r, decimal-leading-zero); grid-row: 1 / span 2; font-weight: 700; font-size: 15px; color: var(--graphite); padding-top: 4px; }
+.rule h3 { font-size: 22px; line-height: 1.25; max-width: 34ch; }
+.rule dl { display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 8px 18px; margin: 0; }
+.rule dt { font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--graphite); font-weight: 700; padding-top: 4px; }
+.rule dd { margin: 0; max-width: 62ch; }
+.rule dd.mark { font-weight: 700; }
+
+/* Proof */
+.feature { background: var(--card); border: 1px solid var(--line); border-radius: 2px; padding: 24px; display: grid; gap: 14px; }
+.kicker { font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--graphite); font-weight: 700; }
+.feature h3 { font-size: 24px; }
+.flow { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; font-size: 13px; }
+.flow span { padding: 3px 10px; border-radius: 2px; border: 1px solid var(--line-strong); background: var(--paper); }
+.flow i { font-style: normal; color: var(--graphite); }
+.mock { border: 1px solid var(--line-strong); border-radius: 2px; overflow: hidden; background: var(--paper); font-size: 13px; }
+.mock-bar { display: flex; align-items: center; gap: 6px; padding: 8px 12px; border-bottom: 1px solid var(--line); background: var(--card); }
+.mock-bar span { display: none; }
+.mock-bar b { font-weight: 700; font-size: 13px; }
+.mock-bar em { font-style: normal; color: var(--graphite); font-size: 12px; margin-left: auto; }
+.mock-row { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1.4fr) minmax(60px, 1fr) 30px 66px; gap: 12px; align-items: center; padding: 9px 12px; border-bottom: 1px solid var(--line); }
+.mock-row:last-child { border-bottom: 0; }
+.mock-row .mn { font-weight: 700; }
+.mock-row .mr { color: var(--graphite); font-size: 12px; }
+.mock-row .mbar { height: 4px; background: var(--line); position: relative; overflow: hidden; }
+.mock-row .mbar i { position: absolute; inset: 0 auto 0 0; background: var(--ink); }
+.mock-row .ms { text-align: right; font-weight: 700; }
+.mv { font-size: 11px; font-weight: 700; text-align: center; border-radius: 2px; padding: 2px 8px; letter-spacing: .04em; text-transform: uppercase; }
+.mv.pursue { background: var(--accent); color: var(--on-accent); }
+.mv.track { background: transparent; color: var(--track); border: 1px solid var(--track); }
+.mv.pass { background: transparent; color: var(--pass); border: 1px solid var(--pass); }
+.signals { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; }
+.signals div { border-top: 2px solid var(--ink); padding-top: 10px; font-size: 13px; color: var(--graphite); }
+.signals b { display: block; color: var(--ink); font-size: 14px; margin-bottom: 4px; }
+.two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 16px; }
+.item { background: var(--card); border: 1px solid var(--line); border-radius: 2px; padding: 20px; display: grid; gap: 8px; align-content: start; }
+.item h3 { font-size: 19px; }
+.item p { color: var(--graphite); font-size: 15px; }
+.fs { margin-top: 30px; }
+.fs h3 { font-size: 22px; margin-bottom: 12px; }
+.fs blockquote { margin: 0 0 18px; padding: 0 0 0 16px; border-left: 3px solid var(--ink); font-size: 19px; line-height: 1.45; max-width: 62ch; }
+
+/* Risks */
+.risks { width: 100%; border-collapse: collapse; }
+.risks th { text-align: left; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--graphite); font-weight: 700; padding: 0 16px 10px 0; border-bottom: 1px solid var(--line-strong); }
+.risks td { padding: 16px 16px 16px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+.risks td:first-child { width: 36%; font-size: 18px; font-weight: 700; line-height: 1.3; }
+.risks td:first-child span { color: var(--graphite); font-size: 12px; font-weight: 700; display: block; margin-bottom: 4px; }
+
+/* Eight weeks */
+.weeks { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 2px solid var(--ink); }
+.week { padding: 16px 18px 4px 0; display: grid; gap: 6px; align-content: start; }
+.week + .week { padding-left: 18px; border-left: 1px solid var(--line); }
+.week .when { font-size: 11px; color: var(--graphite); text-transform: uppercase; letter-spacing: .08em; font-weight: 700; margin-top: 4px; }
+.week h3 { font-size: 19px; }
+.week p { color: var(--graphite); font-size: 15px; }
+
+/* Background */
+.roles { display: grid; gap: 20px; }
+.role { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px 16px; }
+.role h3 { font-size: 18px; }
+.role .when { font-size: 13px; color: var(--graphite); white-space: nowrap; }
+.role .what { grid-column: 1 / -1; color: var(--graphite); }
+.role ul { grid-column: 1 / -1; margin: 4px 0 0; padding-left: 18px; color: var(--graphite); }
+.role li { margin: 3px 0; }
+.subhead { font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--graphite); font-weight: 700; margin: 30px 0 14px; }
+
+/* Contact */
+.ask { font-size: 24px; line-height: 1.3; max-width: 34ch; }
+.contact { display: grid; gap: 10px; font-size: 17px; margin-top: 22px; }
+.contact .row { display: flex; gap: 14px; flex-wrap: wrap; align-items: baseline; }
+.contact .k { font-size: 11px; color: var(--graphite); width: 90px; text-transform: uppercase; letter-spacing: .08em; font-weight: 700; }
+footer { padding: 28px 0 56px; font-size: 13px; color: var(--graphite); display: grid; gap: 6px; }
+
+/* Responsive */
+@media (max-width: 960px) {
+  header.top nav { display: none; }
+  header.top .btn { margin-left: auto; }
+  .cover { grid-template-columns: minmax(0, 1fr); gap: 28px; padding-top: 28px; }
+  .verdict { position: static; }
+  section.block { grid-template-columns: minmax(0, 1fr); gap: 14px; padding: 40px 0; }
+  .label { grid-template-columns: auto auto minmax(0, 1fr); align-items: baseline; gap: 10px; }
+  .label .note { grid-column: 1 / -1; margin-top: 0; }
+  .get { grid-template-columns: 30px minmax(0, 1fr); }
+  .get .see { grid-column: 2; }
+  .band { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .band div:nth-child(3) { padding-left: 0; border-left: 0; }
+  .band div:nth-child(n+3) { border-top: 1px solid var(--line); }
+  .signals { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .two, .weeks { grid-template-columns: minmax(0, 1fr); }
+  .week + .week { padding-left: 0; border-left: 0; border-top: 1px solid var(--line); margin-top: 14px; padding-top: 18px; }
+  .rule { grid-template-columns: 36px minmax(0, 1fr); }
+  .rule h3 { font-size: 20px; }
+  .rule dl { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+  .rule dd { margin-bottom: 10px; }
+  .mock-row { grid-template-columns: minmax(0, 1fr) 30px 66px; }
+  .mock-row .mr, .mock-row .mbar { display: none; }
+}
+@media (max-width: 520px) {
+  .wrap { padding: 0 16px; }
+  .status { display: none; }
+  .masthead { grid-template-columns: 52px minmax(0, 1fr); font-size: 12px; }
+  .three li { font-size: 16px; }
+  .signals { grid-template-columns: minmax(0, 1fr); }
+  .risks, .risks tbody, .risks tr, .risks td { display: block; width: 100%; }
+  .risks thead { display: none; }
+  .risks td:first-child { width: 100%; padding-bottom: 4px; border-bottom: 0; }
+  .risks td:last-child { padding-top: 0; }
+  .role { grid-template-columns: minmax(0, 1fr); }
+  .band b { font-size: 30px; }
+}
+@media print {
+  header.top { position: static; }
+  .verdict { position: static; }
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="name" href="#summary">Arnav Bansal</a>
+    <span class="status"><i aria-hidden="true"></i>Available 4 Jan to 26 Feb 2027</span>
+    <nav aria-label="Sections">
+      <a href="#summary">Summary</a><a href="#picks">Picks</a><a href="#value">What you get</a><a href="#think">How I think</a><a href="#proof">Proof</a><a href="#risks">Risks</a><a href="#weeks">Eight weeks</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="btn primary small" href="mailto:arnav.bansal25@iimb.ac.in">Email me</a>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="cover" id="summary" aria-labelledby="title">
+    <div>
+      <div class="masthead" aria-label="Memo header">
+        <span class="k">Memo</span><span class="v">November 2026</span>
+        <span class="k">To</span><span class="v">Partners at venture funds in the Gulf and Singapore</span>
+        <span class="k">From</span><span class="v">Arnav Bansal · founder of Violette · IIM Bangalore, Class of 2028</span>
+        <span class="k">Re</span><span class="v">Eight weeks of sourcing and screening, on site, 4 January to 26 February 2027</span>
+      </div>
+      <h1 id="title">Building ventures, <span class="u">or helping the people who do.</span></h1>
+      <div class="short">
+        <h2 class="eyebrow">The short version</h2>
+        <ol class="three">
+          <li><span><b>What you get.</b> A sourcing desk that runs from week one: a ranked digest of new rounds twice a week, a founder file and call questions for every company you want to meet, and a one-page memo within a day of asking.<a class="cite" href="#value" aria-label="See section 1">1</a></span></li>
+          <li><span><b>Why me.</b> I've built a company on my own money, built the sourcing tool I'd use at your fund, and I put my calls on record so you can check them later.<a class="cite" href="#think" aria-label="See section 2">2</a><a class="cite" href="#proof" aria-label="See section 3">3</a></span></li>
+          <li><span><b>The ask.</b> Eight weeks on site, from 4 January to 26 February 2027, at a fund or a venture-backed startup in the Gulf or Singapore.</span></li>
+        </ol>
+      </div>
+    </div>
+    <aside class="verdict" aria-label="Verdict and contact">
+      <span class="stamp">Pursue</span>
+      <p>My own verdict on myself, so you know where I stand. The evidence is in sections 1 to 3. The risks are in section 4.</p>
+      <span class="dates">4 Jan to 26 Feb 2027</span>
+      <p>On site in the Gulf or Singapore, in sourcing and screening.</p>
+      <div class="btns"><a class="btn primary" href="mailto:arnav.bansal25@iimb.ac.in">Email me</a><a class="btn" href="https://www.linkedin.com/in/arnavbansall">LinkedIn</a></div>
+    </aside>
+  </section>
+
+  <div class="band" aria-label="In numbers">
+    <div><b>50+</b><span>early-stage startups screened since 2025</span></div>
+    <div><b>60</b><span>GCC companies tracked, each checked against its source</span></div>
+    <div><b>20</b><span>questions investors keep asking, drawn from 134 put to 44 founders</span></div>
+    <div><b>32</b><span>forecasts on record in Signal Scout, scored as they settle</span></div>
+  </div>
+
+  <section class="picks" id="picks" aria-labelledby="h-picks">
+    <div class="picks-head">
+      <div>
+        <p class="eyebrow" id="picks-eyebrow">Before you read about me</p>
+        <h2 id="h-picks">Three companies I'd bring to your Monday meeting</h2>
+      </div>
+      <p id="picks-note">From my scan of Gulf and India-linked rounds announced 31 October to 8 November 2026. Each one in five parts: the company, its numbers, why now, the biggest risk and a dated call you can score me on. Every number links to its source; company figures and my own arithmetic are marked.</p>
+    </div>
+    <div class="pick-grid" id="pick-grid">
+      <article class="pick"><div class="pick-top"><div><h3>mamun</h3><p class="where">Muscat, with entities in Abu Dhabi and Hong Kong</p></div><span class="mv pursue">Pursue</span></div><p class="round">$3M seed · 4 Nov 2026 · Phaze Ventures (lead, Oman Fund), Jasoor Ventures</p><p class="what">Sharia-compliant trade finance with AI underwriting for the Greater Bay Area, Oman and UAE corridor. Licensed by Oman&#x27;s Financial Services Authority (CMI051).</p><div class="figs" aria-label="Key numbers"><div class="fig"><b>40%</b><span>of settlements already clear through Hong Kong (company figure)</span></div><div class="fig"><b>#26</b><span>Rising Star, Deloitte Technology Fast 50 Middle East 2025</span></div><div class="fig"><b>41%</b><span>of SME trade-finance applications are turned down (ADB, cited in the release)</span></div></div><dl><div><dt>Why now</dt><dd>Oman's non-oil exports are up about 10% and re-exports 13.6% through July 2026 (company release), and mamun is already licensed and settling in three places.</dd></div><div><dt>The biggest risk</dt><dd>Credit losses on first-time importers with no history. No loss rate is public.</dd></div></dl><div class="call"><span class="call-k">My call</span><div class="p"><b>25%</b><span>Closes a Series A of $8M or more by 31 Dec 2028</span></div><p class="why">Base rate 7 to 25%: MENA early-stage startups that ever reach Series A (MAGNiTT, 2026) to seed companies that do within two years (Carta, 2026). I sit at the top: licensed, settling in three jurisdictions, already ranked. Against it: MENA early-stage deals fell 42% in 9M 2026.</p><p class="kill">I cut it to 15% if no volume figure is public by June 2027.</p></div><dl><div><dt>What I'd check first</dt><dd>Loss rates by corridor, and how the model prices a first-time importer with no history.</dd></div></dl><p class="src">Sources: <a href="https://www.wamda.com/2026/11/oman-mamun-secures-3-million-expand-gulf-asia-trade-financing">Wamda</a> · <a href="https://www.malaymail.com/news/money/mediaoutreach/2026/11/04/mamun-raises-us3-million-to-finance-cross-border-trade-between-the-gulf-and-asia/499046">Media OutReach</a> · <a href="https://www.magnitt.com/research/Early-stage-funnel-report-51063">MAGNiTT</a> · <a href="https://carta.com/data/linkedin-seed-to-series-a-graduation-rates/">Carta</a></p></article>
+      <article class="pick"><div class="pick-top"><div><h3>Clinics On Cloud</h3><p class="where">Pune, with the UAE as its global hub</p></div><span class="mv track">Track</span></div><p class="round">₹120 Cr (about $12.5M) Series A at a ₹600 Cr (about $63M) valuation · 3 Nov 2026 · Model42 (Enlightened Minds Investments, UAE)</p><p class="what">AI health ATMs, box clinics and mobile units for preventive screening. Founded 2018 and bootstrapped until this round.</p><div class="figs" aria-label="Key numbers"><div class="fig"><b>3,500+</b><span>deployments in 200 Indian cities and 8 countries (company figure)</span></div><div class="fig"><b>12M+</b><span>patients screened to date (company figure)</span></div><div class="fig"><b>$18K</b><span>of valuation per deployment (my arithmetic: $63M / 3,500)</span></div></div><dl><div><dt>Why now</dt><dd>Bootstrapped for eight years, it now has ₹120 Cr and a UAE-based lead investor to take a proven Indian product abroad.</dd></div><div><dt>The biggest risk</dt><dd>UAE health-regulator approval takes months, and kiosk economics built for Indian prices may not hold at Gulf costs.</dd></div></dl><div class="call"><span class="call-k">My call</span><div class="p"><b>60%</b><span>Names a paying UAE customer or a live UAE site by 30 Sep 2027</span></div><p class="why">No sourced base rate. For it: the UAE is the stated hub, the lead investor is UAE-based and co-founded by two doctors, and the cash is in hand. Against it: devices and clinics need UAE health-regulator approval, which takes months.</p><p class="kill">I cut it to 40% if no UAE partner is named by March 2027.</p></div><dl><div><dt>What I'd check first</dt><dd>Who pays per screening in the UAE (employers, insurers or patients), and whether kiosk economics built for Indian prices hold at Gulf costs.</dd></div></dl><p class="src">Sources: <a href="https://inc42.com/buzz/clinics-on-cloud-bags-%e2%82%b9120-cr-to-take-its-health-atms-global/">Inc42</a> · <a href="https://startuptalky.com/news/clinics-on-cloud-raises-120-cr-series-a-model42/">StartupTalky</a></p></article>
+      <article class="pick"><div class="pick-top"><div><h3>Persona</h3><p class="where">GCC-based venture studio</p></div><span class="mv track">Track</span></div><p class="round">$630K pre-seed · 6 Nov 2026 · Upturn (lead)</p><p class="what">Builds consumer brands with creators and media owners, who share ownership. Eight brands across food and beverage, FMCG, beauty, retail and lifestyle (company figure).</p><div class="figs" aria-label="Key numbers"><div class="fig"><b>8</b><span>brands live across five categories (company figure)</span></div><div class="fig"><b>$79K</b><span>of new capital per brand (my arithmetic: $630K / 8)</span></div><div class="fig"><b>42%</b><span>fall in MENA early-stage deals in 9M 2026 (MAGNiTT)</span></div></div><dl><div><dt>Why now</dt><dd>Gulf seed money is scarce (early-stage deals fell 42% in 9M 2026), which favours a studio that launches a brand on about $79K.</dd></div><div><dt>The biggest risk</dt><dd>Eight brands on $630K is thin, and a creator who leaves may take the audience with them.</dd></div></dl><div class="call"><span class="call-k">My call</span><div class="p"><b>30%</b><span>Raises a seed round of $2M or more by 31 Dec 2027</span></div><p class="why">No sourced base rate for Gulf pre-seed to seed. Against it: seed money is scarcer and $79K a brand is thin. For it: eight live brands is real output for a pre-seed studio, and one breakout brand would carry the round.</p><p class="kill">I cut it to 20% if no brand-level revenue is shared by June 2027.</p></div><dl><div><dt>What I'd check first</dt><dd>Revenue concentration across the eight, repeat purchase per brand, and who owns the audience when a creator leaves.</dd></div></dl><p class="src">Sources: <a href="https://menastartupdigest.com/persona-raises-630k-pre-seed-to-expand-eight-consumer-brands-across-the-gulf/">MENA Startup Digest</a> · <a href="https://thestartupscene.me/INVESTMENTS/Persona-Raises-630-000-to-Build-Creator-Led-Consumer-Brands">The Startup Scene</a> · <a href="https://www.magnitt.com/research/Early-stage-funnel-report-51063">MAGNiTT</a></p></article>
+    </div>
+    <div class="picks-foot"><span><b>Tell me your thesis, and I'll send three for your fund within 24 hours.</b></span><a class="btn primary small" href="mailto:arnav.bansal25@iimb.ac.in?subject=Three%20for%20our%20fund">Send me your thesis</a></div>
+  </section>
+
+  <section class="block" id="value" aria-labelledby="h-value">
+    <div class="label"><span class="num">§1</span><span class="ttl">What you get</span><p class="note">Each of these starts in week one.</p></div>
+    <div>
+      <h2 id="h-value">What I'd add to your fund</h2>
+      <p class="intro">Five things, each one already working, so you can judge the output before you judge me.</p>
+      <div class="gets">
+        <div class="get"><span class="n">01</span><div><h3>Deal flow you'd otherwise miss</h3><p>Rounds from the Gulf, Singapore and the India corridor, screened against your thesis, ranked and argued, every Sunday and Wednesday.</p></div><span class="see"><a href="https://claude.ai/artifact/5W9snSxJwho3L7iT3MgVyV">See Signal Scout's feed</a></span></div>
+        <div class="get"><span class="n">02</span><div><h3>A founder file before every first call</h3><p>What the founders claim and whether a registry or a second source backs it, their own words, and the questions that matter most for that company.</p></div><span class="see"><a href="https://claude.ai/artifact/5W9snSxJwho3L7iT3MgVyV#c-clueso">See Clueso's file</a></span></div>
+        <div class="get"><span class="n">03</span><div><h3>A one-page memo within a day</h3><p>Facts, estimates and predictions, each labelled, so a partner sees at a glance what's known and what's a bet.</p></div><span class="see"><a href="https://claude.ai/artifact/5W9snSxJwho3L7iT3MgVyV#memo-clueso">See the Clueso memo</a></span></div>
+        <div class="get"><span class="n">04</span><div><h3>Calls you can audit</h3><p>Every prediction I make carries a probability, a date and a test, and gets scored when it settles. By week eight you'll know how far to trust me.</p></div><span class="see"><a href="https://claude.ai/artifact/5W9snSxJwho3L7iT3MgVyV#track">See the track record</a></span></div>
+        <div class="get"><span class="n">05</span><div><h3>Operator help for your founders</h3><p>I've built a Shopify storefront from scratch, run Meta ads, imported from China and sold into the US on US hours. Consumer and commerce founders can use that from day one.</p></div><span class="see"><span class="none">Ask me in the call</span></span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="think" aria-labelledby="h-think">
+    <div class="label"><span class="num">§2</span><span class="ttl">How I think</span><p class="note">The rules I'd hold a founder to. I hold myself to them first.</p></div>
+    <div>
+      <h2 id="h-think">Five rules, and where each one came from</h2>
+      <p class="intro">None of these came from a book. Each one came from something I built, sold or got wrong.</p>
+      <div class="rules">
+        <article class="rule">
+          <h3>Find the rule that can kill a deal before negotiating anything else.</h3>
+          <dl>
+            <dt>Where it came from</dt><dd>I found an enterprise logistics partnership with Samsung SDS on my own and took it to final commercial terms. It stopped at a vendor rule, a minimum operating history we didn't yet meet. I could have found that rule on day one.</dd>
+            <dt>In my work</dt><dd>Signal Scout runs a fund's hard filters before it scores anything.</dd>
+          </dl>
+        </article>
+        <article class="rule">
+          <h3>Write down what you believe, with a number and a date.</h3>
+          <dl>
+            <dt>Why</dt><dd>A forecast without a date can't be wrong, so it can't teach you anything.</dd>
+            <dt>In my work</dt><dd>Scout marks every line as a fact, an estimate or a prediction, starts each prediction from a base rate, and keeps score of its own calls.</dd>
+          </dl>
+        </article>
+        <article class="rule">
+          <h3>Judge founders on behaviour, not pedigree.</h3>
+          <dl>
+            <dt>Why</dt><dd>At the earliest stage the numbers are too young to decide anything, and pedigree is the market's shortcut. It misses operators whose edge is years spent inside a problem.</dd>
+            <dt>In my work</dt><dd>Founder Signal: the twenty questions investors ask, in order. What public data can't show becomes the agenda for the first call.</dd>
+          </dl>
+        </article>
+        <article class="rule">
+          <h3>Treat capital efficiency as a skill, not a phase.</h3>
+          <dl>
+            <dt>Where it came from</dt><dd>Violette's designs need laser-cut fabric and hardware that Indian makers mostly can't supply on time. I import, and I set up supply so almost no money sits in stock. The brand runs on about 30x less capital than a stock-led launch.</dd>
+            <dt>What I got wrong</dt><dd class="mark">I launched my first paid ads before purchase tracking was confirmed, so the test taught me less than it cost. Measure first, then spend.</dd>
+          </dl>
+        </article>
+        <article class="rule">
+          <h3>Switch off your own system when it stops working.</h3>
+          <dl>
+            <dt>Where it came from</dt><dd>I built OutreachOS on Google Sheets and Apps Script and seeded it across 650+ firms. It guessed email addresses. Most messages never arrived, and the ones that did were generic. I stopped using it.</dd>
+            <dt>In my work</dt><dd>This search runs on verified addresses, one message per person, written for that person.</dd>
+          </dl>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="proof" aria-labelledby="h-proof">
+    <div class="label"><span class="num">§3</span><span class="ttl">Proof</span><p class="note">Built in the last month. Open any of it.</p></div>
+    <div>
+      <h2 id="h-proof">What you can open today</h2>
+      <p class="intro">Claims I can link, I've linked.</p>
+      <article class="feature">
+        <span class="kicker">Product · October 2026</span>
+        <h3>Signal Scout, a sourcing agent for venture funds</h3>
+        <p>A fund sets its thesis: stage, round size, geography, sector or tech-agnostic, deep tech or not. Scout ranks new rounds against it, opens a founder file from the public record, and writes forecasts it can be held to. It reads founders from their own words, quotes its evidence and checks each quote against the source. It never scrapes LinkedIn or labels personality.</p>
+        <div class="flow" aria-label="How a company moves through Signal Scout"><span>Thesis gate</span><i>→</i><span>Model tree</span><i>→</i><span>Founder file</span><i>→</i><span>Forecasts</span><i>→</i><span>Analyst vs red team</span><i>→</i><span>One-page memo</span></div>
+        <div class="mock" role="table" aria-label="A sample of Signal Scout's feed">
+          <div class="mock-bar" aria-hidden="true"><span></span><span></span><span></span><b>Signal Scout</b><em>Growth · Series A to C · Asia</em></div>
+          <div class="mock-row" role="row"><span class="mn" role="cell">IPID</span><span class="mr" role="cell">Singapore · Series A, $16M</span><span class="mbar" aria-hidden="true"><i style="width:78%"></i></span><span class="ms" role="cell">78</span><span class="mv pursue" role="cell">Pursue</span></div>
+          <div class="mock-row" role="row"><span class="mn" role="cell">OneByZero</span><span class="mr" role="cell">Singapore · Series A, $20M</span><span class="mbar" aria-hidden="true"><i style="width:77%"></i></span><span class="ms" role="cell">77</span><span class="mv pursue" role="cell">Pursue</span></div>
+          <div class="mock-row" role="row"><span class="mn" role="cell">Ailytics</span><span class="mr" role="cell">Singapore · Series A, $7.4M</span><span class="mbar" aria-hidden="true"><i style="width:77%"></i></span><span class="ms" role="cell">77</span><span class="mv pursue" role="cell">Pursue</span></div>
+          <div class="mock-row" role="row"><span class="mn" role="cell">1001</span><span class="mr" role="cell">Dubai · Series A, $30M</span><span class="mbar" aria-hidden="true"><i style="width:69%"></i></span><span class="ms" role="cell">69</span><span class="mv track" role="cell">Track</span></div>
+        </div>
+        <p class="small muted">From Scout's feed on 1 November 2026, under a growth-stage Asia thesis: the top three, and one it holds back because too little of its evidence is public yet. It runs a sourcing sweep every Sunday and Wednesday. <a href="https://claude.ai/artifact/5W9snSxJwho3L7iT3MgVyV">Open Signal Scout</a></p>
+      </article>
+
+      <div class="fs" id="founder-signal">
+        <h3>Founder Signal</h3>
+        <blockquote>Across 44 pitches the panel asked 134 questions. They were the same twenty, asked again and again in the same order.</blockquote>
+        <div class="signals">
+          <div><b>The idea</b>“What do they use today, and why would they switch to you?”</div>
+          <div><b>The proof</b>“Do customers come back?”</div>
+          <div><b>The engine</b>“Walk me through the money on one unit.”</div>
+          <div><b>The deal</b>“Why this valuation?”</div>
+          <div><b>The founder</b>Do they answer the question that was asked?</div>
+        </div>
+      </div>
+
+      <div class="two">
+        <article class="item">
+          <span class="kicker">Research · 60 companies</span>
+          <h3>Gulf Corridor Tracker</h3>
+          <p>Early-stage companies across the GCC, each checked against its source and tagged when it has a verified India link. It's how I find the companies worth writing to funds about.</p>
+        </article>
+        <article class="item">
+          <span class="kicker">Memos · one page each</span>
+          <h3>Pass or Pursue</h3>
+          <p>Short screens that end in a call. The first covers Keep Converting, a UAE AI-commerce company, after its $2M pre-seed. The newest is <a href="https://claude.ai/artifact/5W9snSxJwho3L7iT3MgVyV#memo-clueso">Scout's first-look memo on Clueso</a>.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="risks" aria-labelledby="h-risks">
+    <div class="label"><span class="num">§4</span><span class="ttl">Risks</span><p class="note">A memo without risks is a pitch.</p></div>
+    <div>
+      <h2 id="h-risks">What could go wrong, and what I'd do about it</h2>
+      <p class="intro">The four questions I'd ask if I were reading this about someone else.</p>
+      <table class="risks">
+        <thead><tr><th scope="col">Risk</th><th scope="col">What I'd do about it</th></tr></thead>
+        <tbody>
+          <tr><td><span>01</span>Eight weeks is short.</td><td>You'd see output in week one and a handover in week eight, so the work outlives my time with you.</td></tr>
+          <tr><td><span>02</span>I haven't held a full-time fund role.</td><td>I've screened 50+ early-stage startups since 2025, and I built the tool I'd use at your desk. Judge the work before the title.</td></tr>
+          <tr><td><span>03</span>I don't live in your city.</td><td>I'll be on site for all eight weeks, on the right pass for the role. Never a visit visa.</td></tr>
+          <tr><td><span>04</span>I run a company of my own.</td><td>Violette has a small team around delivery, and my IIM Bangalore and final BTech terms both leave January and February free. Those eight weeks are yours.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="block" id="weeks" aria-labelledby="h-weeks">
+    <div class="label"><span class="num">§5</span><span class="ttl">Eight weeks</span><p class="note">Output in week one, not week four.</p></div>
+    <div>
+      <h2 id="h-weeks">What your eight weeks would look like</h2>
+      <p class="intro">On site from 4 January to 26 February 2027. The work stays with your team when I leave.</p>
+      <div class="weeks">
+        <div class="week"><span class="when">Week 1</span><h3>Learn how you decide</h3><p>Your thesis and the last 20 companies you backed, passed on or missed. I set Signal Scout to your thesis and report how often it agrees with your 20 calls.</p></div>
+        <div class="week"><span class="when">Weeks 2 to 6</span><h3>Source and screen</h3><p>Ten ranked digests, two a week, about 150 companies screened against your thesis, a founder file for every company you want to meet, and any memo you ask for within 24 hours.</p></div>
+        <div class="week"><span class="when">Weeks 7 and 8</span><h3>Keep score, hand over</h3><p>Every call I made, scored: how many came true at each probability I gave. Then a handover so your team keeps the desk running.</p></div>
+      </div>
+      <p class="small muted" style="margin-top:22px">If something else matters more to your team in January, I'll do that instead.</p>
+    </div>
+  </section>
+
+  <section class="block" id="background" aria-labelledby="h-bg">
+    <div class="label"><span class="num">§6</span><span class="ttl">Background</span></div>
+    <div>
+      <h2 id="h-bg">Where I've been</h2>
+      <div class="roles" style="margin-top:20px">
+        <div class="role"><h3>Violette · Founder</h3><span class="when">Since 2024</span>
+          <p class="what">A women's fashion brand, self-funded, sold online at <a href="https://www.violettefashion.in">violettefashion.in</a>. Four collections and about 50 styles at ₹1,890 to ₹3,990, on a Shopify storefront I built myself. Shortlisted for the final interview of ISB's I-Venture Immersive Programme.</p></div>
+        <div class="role"><h3>Lumens Depot · Business development</h3><span class="when">Since Oct 2026</span>
+          <p class="what">Selling LED lighting into the US market, on US hours.</p></div>
+        <div class="role"><h3>Independent startup evaluator and GTM adviser</h3><span class="when">Since 2025</span>
+          <p class="what">Screened 50+ early-stage startups and advised some of their founders on go-to-market.</p></div>
+        <div class="role"><h3>IIM Bangalore Entrepreneurship and Startup Wing · Core Coordinator</h3><span class="when">Since Nov 2026</span>
+          <p class="what">Selected to lead the BBA DBE entrepreneurship and startup team.</p></div>
+      </div>
+      <p class="subhead">Education</p>
+      <div class="roles">
+        <div class="role"><h3>IIM Bangalore · BBA, Digital Business and Entrepreneurship</h3><span class="when">Class of 2028</span></div>
+        <div class="role"><h3>Programmes</h3><span class="when">2025 and 2026</span>
+          <p class="what">McKinsey.org Forward Program (Dec 2025) · Aspire Leaders Program (Jul 2026) · PPGF's ICPC political consulting internship (Oct 2026) · Finance and Operations Lead, AWS Student Builder Group</p></div>
+      </div>
+      <p class="subhead">Projects</p>
+      <div class="roles">
+        <div class="role"><h3>AI credit scoring for small businesses</h3><span class="when">Due Mar 2027</span>
+          <p class="what">My final-year BTech computer science project: scoring small businesses from their UPI and GST sales.</p></div>
+        <div class="role"><h3>FraudLens</h3><span class="when">2026</span>
+          <p class="what">A UPI fraud-detection dashboard with explainable AI, built in a team of four for my BTech computer science course.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="contact" aria-labelledby="h-contact">
+    <div class="label"><span class="num">§7</span><span class="ttl">Contact</span><p class="note">The next step is a call.</p></div>
+    <div>
+      <h2 id="h-contact" class="ask">If this is worth a first call, tell me which company you're looking at. I'll send a one-page memo on it before we speak.</h2>
+      <div class="contact">
+        <div class="row"><span class="k">Email</span><a href="mailto:arnav.bansal25@iimb.ac.in">arnav.bansal25@iimb.ac.in</a></div>
+        <div class="row"><span class="k">LinkedIn</span><a href="https://www.linkedin.com/in/arnavbansall">linkedin.com/in/arnavbansall</a></div>
+        <div class="row"><span class="k">Brand</span><a href="https://www.violettefashion.in">violettefashion.in</a></div>
+        <div class="row"><span class="k">Read</span><span><a href="files/Arnav_Bansal_Investment_Memo.pdf">The two-page memo</a> · <a href="files/Arnav_Bansal_Eight_Weeks.pdf">The eight-week plan</a> · <a href="files/Arnav_Bansal_Firms_That_Last.pdf">Research brief: the firms that last</a> · <a href="files/Arnav_Bansal_CV.pdf">CV</a></span></div>
+        <div class="row"><span class="k">Based in</span><span>Delhi NCR, India</span></div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <span>I write twice a week on LinkedIn and Substack about life, money and perspective.</span>
+    <span>Claims I can link, I've linked. Everything else is my own view, and labelled as one.</span>
+  </footer>
+</main>
+
+<script>
+/* Scroll spy: underline the section you're reading in the top bar. */
+(function () {
+  var links = Array.prototype.slice.call(document.querySelectorAll('header.top nav a'));
+  if (!('IntersectionObserver' in window) || !links.length) return;
+  var byId = {};
+  links.forEach(function (a) { byId[a.getAttribute('href').slice(1)] = a; });
+  var current = null;
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (en) {
+      if (en.isIntersecting && byId[en.target.id]) {
+        if (current) current.removeAttribute('aria-current');
+        current = byId[en.target.id];
+        current.setAttribute('aria-current', 'true');
+      }
+    });
+  }, { rootMargin: '-35% 0px -60% 0px' });
+  Object.keys(byId).forEach(function (id) { var el = document.getElementById(id); if (el) io.observe(el); });
+})();
+</script>
+
+<script>
+/* Per-fund picks. Add an entry keyed by a hash name (e.g. "beco") and send the partner
+   the page link ending in #beco: the picks block then shows that fund's three companies.
+   With no matching entry, the week's general picks stay as they are. */
+(function () {
+  var FUNDS = {};
+  function esc(t) { return String(t).replace(/[&<>"]/g, function (c) { return {"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;"}[c]; }); }
+  function show() {
+    var f = FUNDS[(location.hash || "").slice(1)];
+    if (!f) return;
+    document.getElementById("picks-eyebrow").textContent = "Picked for " + f.name;
+    document.getElementById("h-picks").textContent = "Three companies for " + f.name + "'s pipeline";
+    document.getElementById("picks-note").textContent = f.note;
+    document.getElementById("pick-grid").innerHTML = f.picks.map(function (p) {
+      var cls = p.verdict === "Pursue" ? "pursue" : p.verdict === "Pass" ? "pass" : "track";
+      var figs = (p.figs || []).map(function (x) { return '<div class="fig"><b>' + esc(x[0]) + '</b><span>' + esc(x[1]) + '</span></div>'; }).join("");
+      var src = (p.src || []).map(function (x) { return '<a href="' + esc(x[1]) + '">' + esc(x[0]) + '</a>'; }).join(" · ");
+      var c = p.call || {};
+      return '<article class="pick"><div class="pick-top"><div><h3>' + esc(p.name) + '</h3><p class="where">' + esc(p.where) + '</p></div>' +
+        '<span class="mv ' + cls + '">' + esc(p.verdict) + '</span></div>' +
+        '<p class="round">' + esc(p.round) + '</p><p class="what">' + esc(p.what) + '</p>' +
+        '<div class="figs" aria-label="Key numbers">' + figs + '</div>' +
+        '<div class="call"><span class="call-k">My call</span><div class="p"><b>' + esc(c.p) + '%</b><span>' + esc(c.q) + '</span></div>' +
+        '<p class="why">' + esc(c.why) + '</p><p class="kill">' + esc(c.kill) + '</p></div>' +
+        '<dl><div><dt>Why it fits your thesis</dt><dd>' + esc(p.fit || "") + '</dd></div><div><dt>What I\'d check first</dt><dd>' + esc(p.check) + '</dd></div></dl>' +
+        '<p class="src">Sources: ' + src + '</p></article>';
+    }).join("");
+    document.getElementById("picks").scrollIntoView();
+  }
+  show();
+  window.addEventListener("hashchange", show);
+})();
+</script>
+</body>
+</html>
