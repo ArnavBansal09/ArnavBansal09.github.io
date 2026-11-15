@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Founder Signal: the question book · Arnav Bansal</title>
+<meta name="description" content="57 questions for reading a founder and a deck: what a number can hide, and what no number shows. By Arnav Bansal.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root { --paper:#f7f7f5; --card:#fff; --ink:#141716; --graphite:#575c59; --line:#e4e5e2; --line-strong:#c8cbc6; --accent:#1d5a3f; --sans:"Inter","Helvetica Neue",Helvetica,Arial,sans-serif; color-scheme: light; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.6 var(--sans); -webkit-font-smoothing: antialiased; }
+a { color: var(--ink); text-decoration-color: var(--line-strong); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+a:hover { color: var(--accent); text-decoration-color: var(--accent); }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
+.wrap { max-width: 780px; margin: 0 auto; padding-left: max(18px, env(safe-area-inset-left, 0px)); padding-right: max(18px, env(safe-area-inset-right, 0px)); }
+header.top { position: sticky; top: 0; z-index: 10; background: var(--paper); border-bottom: 1px solid var(--line); }
+header.top > .wrap { display: flex; align-items: center; justify-content: space-between; gap: 14px; padding-top: 10px; padding-bottom: 10px; }
+.name { font-size: 17px; font-weight: 700; text-decoration: none; letter-spacing: -.01em; }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 40px; padding: 8px 16px; border-radius: 3px; font-weight: 700; font-size: 14px; text-decoration: none; border: 1px solid var(--line-strong); white-space: nowrap; }
+.btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+.btn.primary:hover { background: var(--ink); border-color: var(--ink); color: #fff; }
+.chips { border-top: 1px solid var(--line); }
+.chips .wrap { display: flex; gap: 6px; overflow-x: auto; padding-top: 7px; padding-bottom: 7px; scrollbar-width: none; }
+.chips .wrap::-webkit-scrollbar { display: none; }
+.chips a { flex: none; font-size: 13px; font-weight: 600; color: var(--graphite); text-decoration: none; padding: 5px 11px; border: 1px solid var(--line); border-radius: 999px; background: var(--card); }
+.chips a:hover { color: var(--ink); border-color: var(--line-strong); }
+.doc { padding-top: 34px; padding-bottom: 56px; }
+.eyebrow { font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--graphite); font-weight: 700; margin: 0 0 8px; }
+h1 { font-size: clamp(32px, 7vw, 48px); line-height: 1.06; letter-spacing: -.025em; margin: 0; text-wrap: balance; }
+.by { color: var(--graphite); font-size: 14px; margin: 10px 0 26px; padding-bottom: 20px; border-bottom: 1px solid var(--line); }
+p { margin: 0 0 14px; max-width: 66ch; }
+h2 { font-size: clamp(22px, 4.6vw, 28px); line-height: 1.15; letter-spacing: -.015em; margin: 44px 0 10px; padding-top: 26px; border-top: 2px solid var(--ink); scroll-margin-top: 110px; text-wrap: balance; }
+h2 .pt { display: block; font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--graphite); font-weight: 700; margin-bottom: 6px; }
+h3 { font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); margin: 28px 0 10px; }
+ol, ul { margin: 0 0 14px; padding-left: 22px; max-width: 66ch; }
+li { margin: 6px 0; }
+.qs { display: grid; gap: 8px; }
+.q { display: grid; grid-template-columns: 30px minmax(0, 1fr); gap: 10px; background: var(--card); border: 1px solid var(--line); border-radius: 3px; padding: 14px 16px; }
+.q .n { font-size: 13px; font-weight: 700; color: var(--graphite); padding-top: 3px; font-variant-numeric: tabular-nums; }
+.q .qq { font-size: 17px; font-weight: 600; line-height: 1.4; margin: 0 0 8px; max-width: none; letter-spacing: -.005em; }
+.q dl { margin: 0; display: grid; gap: 4px; }
+.q dl div { display: grid; grid-template-columns: 124px minmax(0, 1fr); gap: 10px; font-size: 14px; line-height: 1.45; }
+.q dt, .note dt { font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: var(--graphite); font-weight: 700; padding-top: 3px; }
+.q dd, .note dd { margin: 0; }
+.note { margin: 0 0 16px; display: grid; border-top: 1px solid var(--line); }
+.note div { display: grid; grid-template-columns: 170px minmax(0, 1fr); gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--line); }
+footer { margin-top: 44px; padding-top: 18px; border-top: 1px solid var(--line); font-size: 13px; color: var(--graphite); }
+@media (max-width: 560px) {
+  .doc { padding-top: 24px; }
+  .q { grid-template-columns: 24px minmax(0, 1fr); gap: 8px; padding: 12px 12px 12px 10px; }
+  .q .qq { font-size: 16px; }
+  .q dl div { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .q dl { gap: 7px; }
+  .note div { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+}
+@media print { header.top { position: static; } .chips { display: none; } .q { break-inside: avoid; } }
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="name" href="../">Arnav Bansal</a><a class="btn primary" href="mailto:arnav.bansal25@iimb.ac.in">Email me</a></div>
+<nav class="chips" aria-label="Parts"><div class="wrap"><a href="#part-1-make-the-numbers-talk">Part 1</a><a href="#part-2-what-no-number-shows">Part 2</a><a href="#part-3-for-companies-crossing-into-the-gulf">Part 3</a><a href="#part-4-listen-to-how-not-only-what">Part 4</a><a href="#part-5-the-note-a-partner-can-use">Part 5</a></div></nav></header>
+<main class="wrap doc">
+<p class="eyebrow">Founder Signal · November 2026</p>
+<h1>The question book</h1>
+<p class="by">Arnav Bansal · founder of Violette · IIM Bangalore, Class of 2028</p>
+<p>A deck shows what happened. It rarely shows why, or whether it will happen again. This is my working list of questions for finding that out: 57 of them, beyond the twenty that investors ask most. Some make a number give up what it is hiding. Others reach what no number shows.</p>
+<p>I use it three ways: to prepare a first call, to read a deck with a pen, and to write a note a partner can act on.</p>
+<h2 id="how-to-use-it">How to use it</h2>
+<ol>
+<li><b>Before the call,</b> read the deck and mark every number. For each one, find its question in Part 1.</li>
+<li><b>Pick eight to ten.</b> Half from Part 1, half from Part 2. Add Part 3 if the company is crossing into the Gulf.</li>
+<li><b>Ask, then stop talking.</b> Write down the first sentence of each answer. The first sentence is the honest one.</li>
+<li><b>Write the note</b> in the format at the end. Five lines a partner can read in a minute.</li>
+</ol>
+<p>The twenty questions investors asked most across 44 pitches, with scoring, are in the <a href="../founder-signal/">Founder Signal app</a>. This book goes where those stop.</p>
+<h2 id="part-1-make-the-numbers-talk"><span class="pt">Part 1</span>Make the numbers talk</h2>
+<p>Every number on a slide was chosen. The question is what was left out when it was.</p>
+<h3>Revenue</h3>
+<div class="qs">
+<article class="q"><span class="n">1</span><div><p class="qq">"If I took out every rupee that isn't yours to keep, what is left?"</p><dl><div><dt>The number on the slide</dt><dd>Revenue</dd></div><div><dt>What it can hide</dt><dd>Money that passes through to sellers, agents or partners</dd></div><div><dt>A strong answer</dt><dd>Gives the net figure from memory and says what came out.</dd></div></dl></div></article>
+<article class="q"><span class="n">2</span><div><p class="qq">"Which month is that? What were the months on either side?"</p><dl><div><dt>The number on the slide</dt><dd>Monthly revenue</dd></div><div><dt>What it can hide</dt><dd>The best month presented as the normal one</dd></div><div><dt>A strong answer</dt><dd>Names three months in a row without looking.</dd></div></dl></div></article>
+<article class="q"><span class="n">3</span><div><p class="qq">"If your largest customer left tomorrow, what would this year's revenue be?"</p><dl><div><dt>The number on the slide</dt><dd>Number of customers</dd></div><div><dt>What it can hide</dt><dd>One customer carrying the business</dd></div><div><dt>A strong answer</dt><dd>Knows the share, and what they are doing to shrink it.</dd></div></dl></div></article>
+<article class="q"><span class="n">4</span><div><p class="qq">"What share of last quarter's sales happened at full price?"</p><dl><div><dt>The number on the slide</dt><dd>Sales</dd></div><div><dt>What it can hide</dt><dd>Demand that exists only at a discount</dd></div><div><dt>A strong answer</dt><dd>A number, and a view on what happens when discounts stop.</dd></div></dl></div></article>
+<article class="q"><span class="n">5</span><div><p class="qq">"If the whole team took next month off, how much of this month's revenue would still arrive?"</p><dl><div><dt>The number on the slide</dt><dd>Recurring revenue</dd></div><div><dt>What it can hide</dt><dd>Revenue that has to be re-won every month</dd></div><div><dt>A strong answer</dt><dd>Separates contracted, habitual and re-sold revenue.</dd></div></dl></div></article>
+</div>
+<h3>Growth</h3>
+<div class="qs">
+<article class="q"><span class="n">6</span><div><p class="qq">"From what to what, between which months, and what did it cost?"</p><dl><div><dt>The number on the slide</dt><dd>"3x growth"</dd></div><div><dt>What it can hide</dt><dd>A tiny base, or a short window</dd></div><div><dt>A strong answer</dt><dd>Three numbers and two dates, at once.</dd></div></dl></div></article>
+<article class="q"><span class="n">7</span><div><p class="qq">"If you switched paid marketing off for a month, what would sales be?"</p><dl><div><dt>The number on the slide</dt><dd>Growth rate</dd></div><div><dt>What it can hide</dt><dd>Growth that is rented from an ad platform</dd></div><div><dt>A strong answer</dt><dd>Has run the test, or knows the organic share.</dd></div></dl></div></article>
+<article class="q"><span class="n">8</span><div><p class="qq">"Which single event explains your biggest month?"</p><dl><div><dt>The number on the slide</dt><dd>A steep chart</dd></div><div><dt>What it can hide</dt><dd>One event doing all the work</dd></div><div><dt>A strong answer</dt><dd>Names it without being defensive: a festival, a press hit, one order.</dd></div></dl></div></article>
+<article class="q"><span class="n">9</span><div><p class="qq">"Are the customers you won this year better or worse than last year's? How do you know?"</p><dl><div><dt>The number on the slide</dt><dd>Customer count over time</dd></div><div><dt>What it can hide</dt><dd>Newer customers who are worse than older ones</dd></div><div><dt>A strong answer</dt><dd>Compares cohorts on spend or retention, not on feel.</dd></div></dl></div></article>
+</div>
+<h3>Customers</h3>
+<div class="qs">
+<article class="q"><span class="n">10</span><div><p class="qq">"How many of them did the main thing last week?"</p><dl><div><dt>The number on the slide</dt><dd>Users or downloads</dd></div><div><dt>What it can hide</dt><dd>People who came once</dd></div><div><dt>A strong answer</dt><dd>Defines "the main thing" first, then gives the number.</dd></div></dl></div></article>
+<article class="q"><span class="n">11</span><div><p class="qq">"Of 100 customers who first bought in January, how many bought again by June without a discount?"</p><dl><div><dt>The number on the slide</dt><dd>Repeat rate</dd></div><div><dt>What it can hide</dt><dd>A blend that flatters</dd></div><div><dt>A strong answer</dt><dd>Answers for a real cohort.</dd></div></dl></div></article>
+<article class="q"><span class="n">12</span><div><p class="qq">"How many of them have paid anything?"</p><dl><div><dt>The number on the slide</dt><dd>Waitlist, pre-orders, letters of intent</dd></div><div><dt>What it can hide</dt><dd>Interest that never became money</dd></div><div><dt>A strong answer</dt><dd>A count, and what the rest are waiting for.</dd></div></dl></div></article>
+<article class="q"><span class="n">13</span><div><p class="qq">"Who was the last customer to leave, and what did you learn that you didn't know before?"</p><dl><div><dt>The number on the slide</dt><dd>Low churn</dd></div><div><dt>What it can hide</dt><dd>Not knowing why people leave</dd></div><div><dt>A strong answer</dt><dd>A name and a specific lesson.</dd></div></dl></div></article>
+<article class="q"><span class="n">14</span><div><p class="qq">"Of your last twenty customers, how many came without you paying for them?"</p><dl><div><dt>The number on the slide</dt><dd>Customer acquisition</dd></div><div><dt>What it can hide</dt><dd>Growth that is all bought</dd></div><div><dt>A strong answer</dt><dd>Knows how each one arrived.</dd></div></dl></div></article>
+</div>
+<h3>Unit economics</h3>
+<div class="qs">
+<article class="q"><span class="n">15</span><div><p class="qq">"What is not in your cost of goods that a sceptic would put there?"</p><dl><div><dt>The number on the slide</dt><dd>Gross margin</dd></div><div><dt>What it can hide</dt><dd>Costs filed somewhere else</dd></div><div><dt>A strong answer</dt><dd>Lists delivery, returns, payment fees or support before you do.</dd></div></dl></div></article>
+<article class="q"><span class="n">16</span><div><p class="qq">"What does the next customer cost, not the average one?"</p><dl><div><dt>The number on the slide</dt><dd>Cost to win a customer</dd></div><div><dt>What it can hide</dt><dd>An average dragged down by the early, easy ones</dd></div><div><dt>A strong answer</dt><dd>Knows the cost is rising and by how much.</dd></div></dl></div></article>
+<article class="q"><span class="n">17</span><div><p class="qq">"How long has your oldest group of customers actually been with you?"</p><dl><div><dt>The number on the slide</dt><dd>Lifetime value</dd></div><div><dt>What it can hide</dt><dd>A lifetime nobody has lived yet</dd></div><div><dt>A strong answer</dt><dd>Won't claim a lifetime longer than the company's history.</dd></div></dl></div></article>
+<article class="q"><span class="n">18</span><div><p class="qq">"Take one order from price to what is left. Which line worries you?"</p><dl><div><dt>The number on the slide</dt><dd>"Profitable on every order"</dd></div><div><dt>What it can hide</dt><dd>One line that is assumed, not measured</dd></div><div><dt>A strong answer</dt><dd>Walks it from memory and points at the weak line.</dd></div></dl></div></article>
+<article class="q"><span class="n">19</span><div><p class="qq">"How many months until a new customer has paid back, in cash, what it cost to win them?"</p><dl><div><dt>The number on the slide</dt><dd>Payback period</dd></div><div><dt>What it can hide</dt><dd>Profit on paper, cash still out</dd></div><div><dt>A strong answer</dt><dd>Answers in cash and in months.</dd></div></dl></div></article>
+</div>
+<h3>Cash, pipeline and price</h3>
+<div class="qs">
+<article class="q"><span class="n">20</span><div><p class="qq">"At today's spending and no new revenue, on what date does the money run out?"</p><dl><div><dt>The number on the slide</dt><dd>Months of runway</dd></div><div><dt>What it can hide</dt><dd>A plan that assumes the plan works</dd></div><div><dt>A strong answer</dt><dd>A date.</dd></div></dl></div></article>
+<article class="q"><span class="n">21</span><div><p class="qq">"Whom do you owe money to that is not on this slide?"</p><dl><div><dt>The number on the slide</dt><dd>Cash in the bank</dd></div><div><dt>What it can hide</dt><dd>Bills not yet paid</dd></div><div><dt>A strong answer</dt><dd>Volunteers payables, taxes or supplier credit.</dd></div></dl></div></article>
+<article class="q"><span class="n">22</span><div><p class="qq">"When you grow faster, does your cash go up or down? Why?"</p><dl><div><dt>The number on the slide</dt><dd>Fast growth</dd></div><div><dt>What it can hide</dt><dd>Growth that eats cash</dd></div><div><dt>A strong answer</dt><dd>Understands who is financing the stock or the receivables.</dd></div></dl></div></article>
+<article class="q"><span class="n">23</span><div><p class="qq">"Which three deals in that pipeline would you bet your own salary on?"</p><dl><div><dt>The number on the slide</dt><dd>Sales pipeline</dd></div><div><dt>What it can hide</dt><dd>Hope with a currency sign</dd></div><div><dt>A strong answer</dt><dd>Names three, with the next step on each.</dd></div></dl></div></article>
+<article class="q"><span class="n">24</span><div><p class="qq">"What has to be true in 24 months for this price to look cheap?"</p><dl><div><dt>The number on the slide</dt><dd>Valuation asked</dd></div><div><dt>What it can hide</dt><dd>A price that needs everything to go right</dd></div><div><dt>A strong answer</dt><dd>Two or three testable conditions, not a mood.</dd></div></dl></div></article>
+<article class="q"><span class="n">25</span><div><p class="qq">"How many customers can you name who would buy this quarter?"</p><dl><div><dt>The number on the slide</dt><dd>Market size</dd></div><div><dt>What it can hide</dt><dd>A large number nobody will ever bill</dd></div><div><dt>A strong answer</dt><dd>A list, not a percentage of a market.</dd></div></dl></div></article>
+</div>
+<h2 id="part-2-what-no-number-shows"><span class="pt">Part 2</span>What no number shows</h2>
+<p>At the earliest stage the numbers are too young to decide anything. These questions read the person, the insight and the judgment.</p>
+<h3>Insight</h3>
+<div class="qs">
+<article class="q"><span class="n">26</span><div><p class="qq">"What do you believe about this customer that your smartest competitor thinks is wrong?"</p><dl><div><dt>What it finds</dt><dd>Whether there is a real, earned view</dd></div><div><dt>A strong answer</dt><dd>Specific, a little uncomfortable, and learned first-hand.</dd></div></dl></div></article>
+<article class="q"><span class="n">27</span><div><p class="qq">"What did you learn in your first six months that made the original plan look naive?"</p><dl><div><dt>What it finds</dt><dd>Whether they learn from the market</dd></div><div><dt>A strong answer</dt><dd>Names the old belief and what replaced it.</dd></div></dl></div></article>
+<article class="q"><span class="n">28</span><div><p class="qq">"How did you first meet this problem, and how long ago?"</p><dl><div><dt>What it finds</dt><dd>Time spent inside the problem</dd></div><div><dt>A strong answer</dt><dd>A story with dates, not a market report.</dd></div></dl></div></article>
+<article class="q"><span class="n">29</span><div><p class="qq">"When did a customer last change your mind?"</p><dl><div><dt>What it finds</dt><dd>Closeness to customers</dd></div><div><dt>A strong answer</dt><dd>A recent example and what changed in the product.</dd></div></dl></div></article>
+<article class="q"><span class="n">30</span><div><p class="qq">"What do customers use this for that you never designed it for?"</p><dl><div><dt>What it finds</dt><dd>Whether they watch real use</dd></div><div><dt>A strong answer</dt><dd>An example that surprised them.</dd></div></dl></div></article>
+</div>
+<h3>Judgment</h3>
+<div class="qs">
+<article class="q"><span class="n">31</span><div><p class="qq">"What are you deliberately not doing this year?"</p><dl><div><dt>What it finds</dt><dd>Focus</dd></div><div><dt>A strong answer</dt><dd>A tempting thing, and the reason it waits.</dd></div></dl></div></article>
+<article class="q"><span class="n">32</span><div><p class="qq">"If you raised half of this, what would you cut first?"</p><dl><div><dt>What it finds</dt><dd>What they think truly matters</dd></div><div><dt>A strong answer</dt><dd>An instant ranking.</dd></div></dl></div></article>
+<article class="q"><span class="n">33</span><div><p class="qq">"If you raised double, what would you still refuse to spend on?"</p><dl><div><dt>What it finds</dt><dd>Discipline when money is easy</dd></div><div><dt>A strong answer</dt><dd>Names something fashionable.</dd></div></dl></div></article>
+<article class="q"><span class="n">34</span><div><p class="qq">"What decision have you been putting off?"</p><dl><div><dt>What it finds</dt><dd>Self-awareness</dd></div><div><dt>A strong answer</dt><dd>Admits one, and says what is stopping them.</dd></div></dl></div></article>
+<article class="q"><span class="n">35</span><div><p class="qq">"What would make you stop?"</p><dl><div><dt>What it finds</dt><dd>Whether persistence has a test</dd></div><div><dt>A strong answer</dt><dd>A condition, not "nothing".</dd></div></dl></div></article>
+</div>
+<h3>Candour</h3>
+<div class="qs">
+<article class="q"><span class="n">36</span><div><p class="qq">"Which number in this deck are you least sure of?"</p><dl><div><dt>What it finds</dt><dd>Honesty about their own data</dd></div><div><dt>A strong answer</dt><dd>Picks one and explains the doubt.</dd></div></dl></div></article>
+<article class="q"><span class="n">37</span><div><p class="qq">"What would your harshest customer say about you?"</p><dl><div><dt>What it finds</dt><dd>Whether they hear criticism</dd></div><div><dt>A strong answer</dt><dd>Quotes a real complaint.</dd></div></dl></div></article>
+<article class="q"><span class="n">38</span><div><p class="qq">"What is the question you hoped I would not ask?"</p><dl><div><dt>What it finds</dt><dd>How they handle the weak spot</dd></div><div><dt>A strong answer</dt><dd>Answers it.</dd></div></dl></div></article>
+</div>
+<h3>Team</h3>
+<div class="qs">
+<article class="q"><span class="n">39</span><div><p class="qq">"Who was the first person to join who could have earned more elsewhere? Why did they come?"</p><dl><div><dt>What it finds</dt><dd>Whether good people follow this founder</dd></div><div><dt>A strong answer</dt><dd>A name, and a reason that is not salary.</dd></div></dl></div></article>
+<article class="q"><span class="n">40</span><div><p class="qq">"Where do you and your co-founder disagree most, and who decides?"</p><dl><div><dt>What it finds</dt><dd>How conflict is settled</dd></div><div><dt>A strong answer</dt><dd>A real disagreement and a clear rule.</dd></div></dl></div></article>
+<article class="q"><span class="n">41</span><div><p class="qq">"What breaks first when you are three times this size?"</p><dl><div><dt>What it finds</dt><dd>Whether they see ahead</dd></div><div><dt>A strong answer</dt><dd>A specific process or person, already being fixed.</dd></div></dl></div></article>
+<article class="q"><span class="n">42</span><div><p class="qq">"What do you still do yourself that you should not?"</p><dl><div><dt>What it finds</dt><dd>Ability to hand over</dd></div><div><dt>A strong answer</dt><dd>Names it, and who takes it next.</dd></div></dl></div></article>
+</div>
+<h3>Market and timing</h3>
+<div class="qs">
+<article class="q"><span class="n">43</span><div><p class="qq">"Why has a large company not done this already, and what happens the day one does?"</p><dl><div><dt>What it finds</dt><dd>Whether the gap is real</dd></div><div><dt>A strong answer</dt><dd>A structural reason, and a plan for that day.</dd></div></dl></div></article>
+<article class="q"><span class="n">44</span><div><p class="qq">"What changed in the last two years that makes this possible now?"</p><dl><div><dt>What it finds</dt><dd>Timing</dd></div><div><dt>A strong answer</dt><dd>A rule, a cost or a habit, with a date.</dd></div></dl></div></article>
+<article class="q"><span class="n">45</span><div><p class="qq">"Who loses money if you win?"</p><dl><div><dt>What it finds</dt><dd>Who will fight back</dd></div><div><dt>A strong answer</dt><dd>Names them and how they will respond.</dd></div></dl></div></article>
+<article class="q"><span class="n">46</span><div><p class="qq">"When someone buys from you, what do they stop buying?"</p><dl><div><dt>What it finds</dt><dd>The true competitor</dd></div><div><dt>A strong answer</dt><dd>A concrete substitute, often not a startup.</dd></div></dl></div></article>
+</div>
+<h3>Money and motive</h3>
+<div class="qs">
+<article class="q"><span class="n">47</span><div><p class="qq">"Why venture money, and not debt, a grant or your own profit?"</p><dl><div><dt>What it finds</dt><dd>Whether this is a venture-scale business</dd></div><div><dt>A strong answer</dt><dd>A reason tied to speed or scale.</dd></div></dl></div></article>
+<article class="q"><span class="n">48</span><div><p class="qq">"What does this company look like if you never raise again?"</p><dl><div><dt>What it finds</dt><dd>Whether the business stands on its own</dd></div><div><dt>A strong answer</dt><dd>A smaller but real company.</dd></div></dl></div></article>
+<article class="q"><span class="n">49</span><div><p class="qq">"What do you want this to be in ten years, and what do you want your own life to be?"</p><dl><div><dt>What it finds</dt><dd>Whether founder and investor want the same ending</dd></div><div><dt>A strong answer</dt><dd>Two answers that fit together.</dd></div></dl></div></article>
+</div>
+<h2 id="part-3-for-companies-crossing-into-the-gulf"><span class="pt">Part 3</span>For companies crossing into the Gulf</h2>
+<p>My own corner. Indian and Singapore companies are choosing the Gulf as their first market abroad. These eight separate a move from an announcement.</p>
+<div class="qs">
+<article class="q"><span class="n">50</span><div><p class="qq">"Who in the Gulf has paid you, not piloted you?"</p><dl><div><dt>What it finds</dt><dd>Real demand there</dd></div><div><dt>A strong answer</dt><dd>A named customer and an invoice.</dd></div></dl></div></article>
+<article class="q"><span class="n">51</span><div><p class="qq">"Which regulator has to sign off, and how long did it take the last company like yours?"</p><dl><div><dt>What it finds</dt><dd>Whether the timeline is honest</dd></div><div><dt>A strong answer</dt><dd>The authority, the licence and a number of months.</dd></div></dl></div></article>
+<article class="q"><span class="n">52</span><div><p class="qq">"Who is your local partner, what do they own, and what happens if they leave?"</p><dl><div><dt>What it finds</dt><dd>Dependence on one relationship</dd></div><div><dt>A strong answer</dt><dd>Clear terms and a second route.</dd></div></dl></div></article>
+<article class="q"><span class="n">53</span><div><p class="qq">"What does it cost to deliver one unit in Dubai compared with home?"</p><dl><div><dt>What it finds</dt><dd>Whether the model survives Gulf costs</dd></div><div><dt>A strong answer</dt><dd>Both numbers, and the price that covers the gap.</dd></div></dl></div></article>
+<article class="q"><span class="n">54</span><div><p class="qq">"Which Gulf country comes second, and why was it not first?"</p><dl><div><dt>What it finds</dt><dd>Depth of market knowledge</dd></div><div><dt>A strong answer</dt><dd>A reasoned order, not "the whole GCC".</dd></div></dl></div></article>
+<article class="q"><span class="n">55</span><div><p class="qq">"Is your Gulf entity a sales office, or is it the company?"</p><dl><div><dt>What it finds</dt><dd>What the move really is</dd></div><div><dt>A strong answer</dt><dd>A straight answer about where decisions and staff sit.</dd></div></dl></div></article>
+<article class="q"><span class="n">56</span><div><p class="qq">"How much of the plan rests on one government programme or one sponsor?"</p><dl><div><dt>What it finds</dt><dd>Policy risk</dd></div><div><dt>A strong answer</dt><dd>Knows the share and has a plan without it.</dd></div></dl></div></article>
+<article class="q"><span class="n">57</span><div><p class="qq">"Whom will you hire locally in the first year?"</p><dl><div><dt>What it finds</dt><dd>Readiness to operate, not visit</dd></div><div><dt>A strong answer</dt><dd>Roles, and how they will find them.</dd></div></dl></div></article>
+</div>
+<h2 id="part-4-listen-to-how-not-only-what"><span class="pt">Part 4</span>Listen to how, not only what</h2>
+<p>Across the 44 pitches, the panel read six things that were never on a slide. I mark each one during a call.</p>
+<ul>
+<li><b>They answer the question that was asked.</b> Not an easier one beside it.</li>
+<li><b>Numbers come from memory.</b> A founder who runs the business by a number does not look it up.</li>
+<li><b>"I don't know" appears at least once.</b> And is followed by when they will know.</li>
+<li><b>They give way on a detail and hold the core.</b> On the spot, with a reason.</li>
+<li><b>They use names.</b> Customers, hires, competitors. Vague answers have no people in them.</li>
+<li><b>The story stays the same</b> from the first answer to the last.</li>
+</ul>
+<h2 id="part-5-the-note-a-partner-can-use"><span class="pt">Part 5</span>The note a partner can use</h2>
+<p>Five lines. Anyone can write "strong founder, good traction". This format forces a view.</p>
+<dl class="note"><div><dt>What I asked</dt><dd>The two or three questions that mattered, by number.</dd></div><div><dt>What I heard</dt><dd>The first sentence of each answer, as close to their words as I can.</dd></div><div><dt>What it changes</dt><dd>One thing I now believe that the deck did not show, for better or worse.</dd></div><div><dt>What I would check next</dt><dd>The single piece of evidence that would settle it, and who holds it.</dd></div><div><dt>My call</dt><dd>Pursue, Track or Pass, with one dated prediction.</dd></div></dl>
+<p><b>An illustration, with invented numbers, to show the format.</b></p>
+<ul>
+<li><b>What I asked.</b> 1, 11 and 36.</li>
+<li><b>What I heard.</b> On 1: "About 40% of that is ours; the rest goes to the sellers." On 11: "I don't have it by cohort. I can get it by Friday." On 36: "The repeat rate. It includes people who came back for a refund."</li>
+<li><b>What it changes.</b> The deck says ₹12 Cr of revenue. The business is closer to ₹5 Cr, and the founder said so without being pushed. Smaller company, more trustworthy founder.</li>
+<li><b>What I would check next.</b> January cohort repeat without discounts. The founder has it by Friday.</li>
+<li><b>My call.</b> Track. 40% that the cohort figure, when it arrives, shows more than one in four buying again.</li>
+</ul>
+<h2 id="what-i-add-next">What I add next</h2>
+<p>This book grows. After every call I add the question I wish I had asked, and I drop any question that three founders in a row answer the same way. If your fund has a question it always asks, I would like to add it with your name beside it.</p>
+<footer><p>Written by Arnav Bansal. Companion to the <a href="../founder-signal/">Founder Signal app</a> and <a href="../signal-scout/">Signal Scout</a>. <a href="../">Back to the memo</a>.</p></footer>
+</main>
+</body>
+</html>

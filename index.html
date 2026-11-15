@@ -4,6 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Arnav Bansal · A memo on hiring me</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<meta name="theme-color" content="#f7f7f5">
 <meta name="description" content="Arnav Bansal, founder of Violette and IIM Bangalore Class of 2028. A memo for venture funds in the Gulf and Singapore on eight weeks of sourcing and screening, 4 January to 26 February 2027.">
 <style>
 /* Colour system, one reason per colour.
@@ -14,7 +18,8 @@
    accent   #1D5A3F  evergreen: growth, money and "go". Used only where we ask for action or recommend
    track    #8A6A12  ochre: wait and watch.   pass #8E3226 brick: stop.
    Verdicts follow a traffic light anyone reads without a legend.
-   Light only, by choice: a partner in dark mode sees the same document we sent. Helvetica throughout. */
+   Light only, by choice: a partner in dark mode sees the same document we sent.
+   Inter on screen, so every phone and laptop renders the same letterforms; Helvetica stays the fallback and the PDF face. */
 :root {
   --paper: #f7f7f5;
   --card: #ffffff;
@@ -26,12 +31,12 @@
   --on-accent: #ffffff;
   --track: #8a6a12;
   --pass: #8e3226;
-  --sans: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --sans: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
   color-scheme: light;
 }
 * { box-sizing: border-box; }
 html, body { margin: 0; }
-html { scroll-behavior: smooth; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 body { background: var(--paper); color: var(--ink); font: 16px/1.6 var(--sans); -webkit-font-smoothing: antialiased; font-variant-numeric: tabular-nums; }
 a { color: var(--ink); text-decoration-color: var(--line-strong); text-decoration-thickness: 1px; text-underline-offset: 3px; }
@@ -251,6 +256,74 @@ footer { padding: 28px 0 56px; font-size: 13px; color: var(--graphite); display:
   .role { grid-template-columns: minmax(0, 1fr); }
   .band b { font-size: 30px; }
 }
+
+/* Phone layer. Most partners open this from a phone between meetings, so the phone page is a
+   scan first: section chips under the bar, each pick shows its verdict and call with the reasoning
+   one tap away, and each rule shows its headline with the story one tap away. */
+header.top nav.chips { display: none; margin: 0; }
+.more-btn { display: none; }
+.fs-links { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 16px; }
+@media (max-width: 960px) {
+  header.top nav.chips { display: block; border-top: 1px solid var(--line); }
+  header.top nav.chips .wrap { display: flex; gap: 6px; overflow-x: auto; padding-top: 7px; padding-bottom: 7px; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+  header.top nav.chips .wrap::-webkit-scrollbar { display: none; }
+  header.top nav.chips a { flex: none; font-size: 13px; font-weight: 600; color: var(--graphite); text-decoration: none; padding: 5px 11px; border: 1px solid var(--line); border-radius: 999px; background: var(--card); white-space: nowrap; }
+  header.top nav.chips a[aria-current="true"] { color: var(--on-accent); background: var(--accent); border-color: var(--accent); }
+  .cover, .picks, section.block { scroll-margin-top: 104px; }
+}
+@media (max-width: 720px) {
+  .wrap { padding-left: max(18px, env(safe-area-inset-left, 0px)); padding-right: max(18px, env(safe-area-inset-right, 0px)); }
+  header.top .wrap { padding-top: 9px; padding-bottom: 9px; }
+  header.top .btn { min-height: 40px; padding: 8px 16px; font-size: 14px; }
+  .btn { min-height: 44px; }
+  .btn.small { min-height: 40px; }
+  .cover { padding: 22px 0 28px; gap: 22px; }
+  .masthead { margin-bottom: 20px; padding-bottom: 14px; }
+  .cover h1 { font-size: clamp(32px, 9.4vw, 44px); }
+  .short { margin-top: 22px; }
+  .three li { font-size: 16px; line-height: 1.55; grid-template-columns: 24px minmax(0, 1fr); }
+  .verdict { padding: 18px; gap: 10px; }
+  .verdict .btns .btn { flex: 1 1 auto; }
+  .picks { padding: 30px 0 34px; gap: 14px; }
+  .picks-head h2, .block h2 { font-size: 24px; }
+  .pick { padding: 16px; gap: 10px; }
+  .pick .where { font-size: 14px; }
+  .pick .round { font-size: 14px; font-weight: 600; }
+  .pick .what, .pick dd { font-size: 15px; }
+  .fig { grid-template-columns: 68px minmax(0, 1fr); }
+  .fig span, .call .why { font-size: 14px; }
+  .call .kill, .pick .src { font-size: 13px; }
+  .pick:not(.open) > .what, .pick:not(.open) > .figs, .pick:not(.open) > dl, .pick:not(.open) > .src, .pick:not(.open) .call .why, .pick:not(.open) .call .kill { display: none; }
+  .more-btn { display: flex; align-items: center; justify-content: space-between; gap: 10px; width: 100%; min-height: 44px; padding: 8px 0 0; border: 0; border-top: 1px solid var(--line); background: transparent; color: var(--ink); font: 600 14px/1.3 var(--sans); text-align: left; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+  .more-btn::after { content: "+"; font-size: 20px; font-weight: 400; color: var(--graphite); line-height: 1; }
+  .open > .more-btn::after { content: "\2212"; }
+  .pick.open > .more-btn { order: 99; }
+  .picks-foot { display: grid; gap: 10px; }
+  .picks-foot .btn { width: 100%; }
+  section.block { padding: 32px 0; }
+  .block .intro { margin-bottom: 18px; }
+  .band div { padding: 16px 12px 16px 0; }
+  .band div + div { padding-left: 14px; }
+  .get { padding: 14px 0; }
+  .get h3 { font-size: 18px; }
+  .rule { padding: 16px 0 14px; gap: 8px 8px; grid-template-columns: 32px minmax(0, 1fr); }
+  .rule h3 { font-size: 18px; }
+  .rule:not(.open) > dl { display: none; }
+  .rule > .more-btn { grid-column: 2; border-top: 0; padding-top: 0; min-height: 36px; color: var(--graphite); }
+  .feature { padding: 16px; }
+  .feature h3 { font-size: 21px; }
+  .fs blockquote { font-size: 17px; }
+  .fs-links .btn { flex: 1 1 100%; }
+  .item { padding: 16px; }
+  .risks td:first-child { font-size: 17px; }
+  .ask { font-size: 21px; }
+  .contact { font-size: 16px; gap: 14px; }
+  .contact .row { display: grid; gap: 2px; }
+  .contact .k { width: auto; }
+  .contact a { overflow-wrap: anywhere; }
+  footer { padding-bottom: calc(40px + env(safe-area-inset-bottom, 0px)); }
+}
+@media print { .chips, .more-btn { display: none !important; } }
 @media print {
   header.top { position: static; }
   .verdict { position: static; }
@@ -267,6 +340,7 @@ footer { padding: 28px 0 56px; font-size: 13px; color: var(--graphite); display:
     </nav>
     <a class="btn primary small" href="mailto:arnav.bansal25@iimb.ac.in">Email me</a>
   </div>
+  <nav class="chips" aria-label="Jump to a section"><div class="wrap"><a href="#picks">Picks</a><a href="#value">What you get</a><a href="#proof">Proof</a><a href="#think">How I think</a><a href="#risks">Risks</a><a href="#weeks">Eight weeks</a><a href="#contact">Contact</a></div></nav>
 </header>
 
 <main class="wrap">
@@ -326,10 +400,10 @@ footer { padding: 28px 0 56px; font-size: 13px; color: var(--graphite); display:
       <h2 id="h-value">What I'd add to your fund</h2>
       <p class="intro">Five things, each one already working, so you can judge the output before you judge me.</p>
       <div class="gets">
-        <div class="get"><span class="n">01</span><div><h3>Deal flow you'd otherwise miss</h3><p>Rounds from the Gulf, Singapore and the India corridor, screened against your thesis, ranked and argued, every Sunday and Wednesday.</p></div><span class="see"><a href="https://claude.ai/artifact/5W9snSxJwho3L7iT3MgVyV">See Signal Scout's feed</a></span></div>
-        <div class="get"><span class="n">02</span><div><h3>A founder file before every first call</h3><p>What the founders claim and whether a registry or a second source backs it, their own words, and the questions that matter most for that company.</p></div><span class="see"><a href="https://claude.ai/artifact/5W9snSxJwho3L7iT3MgVyV#c-clueso">See Clueso's file</a></span></div>
-        <div class="get"><span class="n">03</span><div><h3>A one-page memo within a day</h3><p>Facts, estimates and predictions, each labelled, so a partner sees at a glance what's known and what's a bet.</p></div><span class="see"><a href="https://claude.ai/artifact/5W9snSxJwho3L7iT3MgVyV#memo-clueso">See the Clueso memo</a></span></div>
-        <div class="get"><span class="n">04</span><div><h3>Calls you can audit</h3><p>Every prediction I make carries a probability, a date and a test, and gets scored when it settles. By week eight you'll know how far to trust me.</p></div><span class="see"><a href="https://claude.ai/artifact/5W9snSxJwho3L7iT3MgVyV#track">See the track record</a></span></div>
+        <div class="get"><span class="n">01</span><div><h3>Deal flow you'd otherwise miss</h3><p>Rounds from the Gulf, Singapore and the India corridor, screened against your thesis, ranked and argued, every Sunday and Wednesday.</p></div><span class="see"><a href="signal-scout/">See Signal Scout's feed</a></span></div>
+        <div class="get"><span class="n">02</span><div><h3>A founder file before every first call</h3><p>What the founders claim and whether a registry or a second source backs it, their own words, and the questions that matter most for that company.</p></div><span class="see"><a href="signal-scout/#c-clueso">See Clueso's file</a></span></div>
+        <div class="get"><span class="n">03</span><div><h3>A one-page memo within a day</h3><p>Facts, estimates and predictions, each labelled, so a partner sees at a glance what's known and what's a bet.</p></div><span class="see"><a href="signal-scout/#memo-clueso">See the Clueso memo</a></span></div>
+        <div class="get"><span class="n">04</span><div><h3>Calls you can audit</h3><p>Every prediction I make carries a probability, a date and a test, and gets scored when it settles. By week eight you'll know how far to trust me.</p></div><span class="see"><a href="signal-scout/#track">See the track record</a></span></div>
         <div class="get"><span class="n">05</span><div><h3>Operator help for your founders</h3><p>I've built a Shopify storefront from scratch, run Meta ads, imported from China and sold into the US on US hours. Consumer and commerce founders can use that from day one.</p></div><span class="see"><span class="none">Ask me in the call</span></span></div>
       </div>
     </div>
@@ -397,7 +471,7 @@ footer { padding: 28px 0 56px; font-size: 13px; color: var(--graphite); display:
           <div class="mock-row" role="row"><span class="mn" role="cell">Ailytics</span><span class="mr" role="cell">Singapore · Series A, $7.4M</span><span class="mbar" aria-hidden="true"><i style="width:77%"></i></span><span class="ms" role="cell">77</span><span class="mv pursue" role="cell">Pursue</span></div>
           <div class="mock-row" role="row"><span class="mn" role="cell">1001</span><span class="mr" role="cell">Dubai · Series A, $30M</span><span class="mbar" aria-hidden="true"><i style="width:69%"></i></span><span class="ms" role="cell">69</span><span class="mv track" role="cell">Track</span></div>
         </div>
-        <p class="small muted">From Scout's feed on 1 November 2026, under a growth-stage Asia thesis: the top three, and one it holds back because too little of its evidence is public yet. It runs a sourcing sweep every Sunday and Wednesday. <a href="https://claude.ai/artifact/5W9snSxJwho3L7iT3MgVyV">Open Signal Scout</a></p>
+        <p class="small muted">From Scout's feed on 1 November 2026, under a growth-stage Asia thesis: the top three, and one it holds back because too little of its evidence is public yet. It runs a sourcing sweep every Sunday and Wednesday. <a href="signal-scout/">Open Signal Scout</a></p>
       </article>
 
       <div class="fs" id="founder-signal">
@@ -410,6 +484,7 @@ footer { padding: 28px 0 56px; font-size: 13px; color: var(--graphite); display:
           <div><b>The deal</b>“Why this valuation?”</div>
           <div><b>The founder</b>Do they answer the question that was asked?</div>
         </div>
+        <p class="fs-links"><a class="btn small" href="founder-signal/">Open Founder Signal</a><a class="btn small" href="question-book/">Read the question book: 57 questions</a></p>
       </div>
 
       <div class="two">
@@ -421,7 +496,7 @@ footer { padding: 28px 0 56px; font-size: 13px; color: var(--graphite); display:
         <article class="item">
           <span class="kicker">Memos · one page each</span>
           <h3>Pass or Pursue</h3>
-          <p>Short screens that end in a call. The first covers Keep Converting, a UAE AI-commerce company, after its $2M pre-seed. The newest is <a href="https://claude.ai/artifact/5W9snSxJwho3L7iT3MgVyV#memo-clueso">Scout's first-look memo on Clueso</a>.</p>
+          <p>Short screens that end in a call. The first covers Keep Converting, a UAE AI-commerce company, after its $2M pre-seed. The newest is <a href="signal-scout/#memo-clueso">Scout's first-look memo on Clueso</a>.</p>
         </article>
       </div>
     </div>
@@ -514,14 +589,18 @@ footer { padding: 28px 0 56px; font-size: 13px; color: var(--graphite); display:
   var links = Array.prototype.slice.call(document.querySelectorAll('header.top nav a'));
   if (!('IntersectionObserver' in window) || !links.length) return;
   var byId = {};
-  links.forEach(function (a) { byId[a.getAttribute('href').slice(1)] = a; });
-  var current = null;
+  links.forEach(function (a) { var k = a.getAttribute('href').slice(1); (byId[k] = byId[k] || []).push(a); });
+  var current = [];
   var io = new IntersectionObserver(function (entries) {
     entries.forEach(function (en) {
       if (en.isIntersecting && byId[en.target.id]) {
-        if (current) current.removeAttribute('aria-current');
+        current.forEach(function (a) { a.removeAttribute('aria-current'); });
         current = byId[en.target.id];
-        current.setAttribute('aria-current', 'true');
+        current.forEach(function (a) {
+          a.setAttribute('aria-current', 'true');
+          var row = a.parentNode;
+          if (row && row.scrollWidth > row.clientWidth) row.scrollTo({ left: a.offsetLeft - 18, behavior: 'smooth' });
+        });
       }
     });
   }, { rootMargin: '-35% 0px -60% 0px' });
@@ -560,6 +639,28 @@ footer { padding: 28px 0 56px; font-size: 13px; color: var(--graphite); display:
   }
   show();
   window.addEventListener("hashchange", show);
+})();
+</script>
+<script>
+/* Phone: each pick and each rule opens on a tap. On wider screens the buttons are hidden and everything shows. */
+(function () {
+  function add(el, closed, opened) {
+    if (el.querySelector(':scope > .more-btn')) return;
+    var b = document.createElement('button');
+    b.type = 'button'; b.className = 'more-btn'; b.setAttribute('aria-expanded', 'false'); b.textContent = closed;
+    b.addEventListener('click', function () {
+      var on = el.classList.toggle('open');
+      b.setAttribute('aria-expanded', on ? 'true' : 'false');
+      b.textContent = on ? opened : closed;
+    });
+    el.appendChild(b);
+  }
+  function wire() {
+    Array.prototype.forEach.call(document.querySelectorAll('.pick'), function (el) { add(el, 'Numbers, risk and sources', 'Show less'); });
+    Array.prototype.forEach.call(document.querySelectorAll('.rule'), function (el) { add(el, 'Where it came from', 'Show less'); });
+  }
+  wire();
+  window.addEventListener('hashchange', function () { setTimeout(wire, 0); });
 })();
 </script>
 </body>
